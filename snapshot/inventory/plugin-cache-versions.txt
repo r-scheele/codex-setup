@@ -5,11 +5,11 @@ openai-bundled/computer-use/1.0.1002056
 openai-bundled/unified-computer-use/26.1123.92249
 openai-bundled/visualize/1.0.128
 openai-curated-remote/apollo/5.0.1
-openai-curated-remote/app-695325bae7348191b58ae9349a963d22/3.0.0
+openai-curated-remote/app-695325bae7348191b58ae9349a963d22/3.1.0
 openai-curated-remote/app-6a314a73f8ac819195b0d55e36b9c609/2.13.0
 openai-curated-remote/binance/5.0.1
 openai-curated-remote/biorender/2.0.1
-openai-curated-remote/figma/23.0.0
+openai-curated-remote/figma/25.0.0
 openai-curated-remote/fiscal-ai/3.1.1
 openai-curated-remote/github/0.1.13-77c10e110b37
 openai-curated-remote/gmail/0.1.10
