@@ -57,4 +57,4 @@ openai-primary-runtime/pdf/26.1210.11222
 openai-primary-runtime/presentations/26.1210.11222
 openai-primary-runtime/spreadsheets/26.1210.11222
 openai-primary-runtime/template-creator/26.1210.11222
-ponytail/ponytail/5.3.3
+ponytail/ponytail/5.4.0
