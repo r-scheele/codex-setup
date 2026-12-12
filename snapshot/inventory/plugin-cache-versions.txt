@@ -8,6 +8,9 @@ openai-bundled/codex-app-tools/26.1209.21633
 openai-bundled/computer-use/1.0.1002408
 openai-bundled/unified-computer-use/26.1209.21633
 openai-bundled/visualize/1.0.132
+openai-curated-remote/apollo/5.0.1
+openai-curated-remote/binance/5.0.1
+openai-curated-remote/biorender/2.0.1
 openai-curated-remote/github/0.1.13-77c10e110b37
 openai-curated-remote/google-drive/0.1.32
 openai-curated-remote/openai-templates/0.1.1
