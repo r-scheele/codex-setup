@@ -25,6 +25,7 @@ openai-curated-remote/sites/1.1.7
 openai-curated-remote/video-tool/0.3.5
 openai-curated-remote/visualize/1.1.0
 openai-curated-remote/work-pets/0.1.6
+openai-curated-remote/yepcode/1.0.0
 openai-curated/alpaca/11c74d6b
 openai-curated/binance/11c74d6b
 openai-curated/biorender/11c74d6b
