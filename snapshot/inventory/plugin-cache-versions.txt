@@ -4,7 +4,7 @@ openai-bundled/codex-app-tools/26.1212.32238
 openai-bundled/computer-use/1.0.1002552
 openai-bundled/unified-computer-use/26.1212.32238
 openai-bundled/visualize/1.0.132
-openai-curated-remote/plugin-management/0.1.0
+openai-curated-remote/plugin-management/0.1.2-proactive.1
 openai-curated-remote/visualize/1.1.0
 openai-curated-remote/work-pets/0.1.6
 openai-curated/alpaca/11c74d6b
