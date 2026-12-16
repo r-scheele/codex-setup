@@ -7,7 +7,7 @@ openai-bundled/visualize/1.0.132
 openai-curated-remote/github/0.1.13-77c10e110b37
 openai-curated-remote/google-drive/0.1.32
 openai-curated-remote/openai-templates/0.1.1
-openai-curated-remote/pages/0.1.47
+openai-curated-remote/pages/0.1.50
 openai-curated-remote/plugin-management/0.1.2-proactive.1
 openai-curated-remote/sites/1.2.8
 openai-curated-remote/visualize/1.1.0
