@@ -9,7 +9,7 @@ openai-curated-remote/google-drive/0.1.32
 openai-curated-remote/openai-templates/0.1.1
 openai-curated-remote/pages/0.1.50
 openai-curated-remote/plugin-management/0.1.2-proactive.1
-openai-curated-remote/sites/1.2.8
+openai-curated-remote/sites/1.2.9
 openai-curated-remote/visualize/1.1.1
 openai-curated-remote/work-pets/0.1.10
 openai-curated/alpaca/11c74d6b
