@@ -7,6 +7,7 @@ openai-bundled/visualize/1.0.132
 openai-curated-remote/apollo/5.0.1
 openai-curated-remote/binance/5.0.1
 openai-curated-remote/biorender/2.0.1
+openai-curated-remote/figma/28.0.0
 openai-curated-remote/openai-templates/0.1.1
 openai-curated-remote/pages/0.1.50
 openai-curated-remote/plugin-management/0.1.2-proactive.1
