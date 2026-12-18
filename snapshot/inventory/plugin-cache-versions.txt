@@ -5,6 +5,7 @@ openai-bundled/computer-use/1.0.1002552
 openai-bundled/unified-computer-use/26.1212.41730
 openai-bundled/visualize/1.0.132
 openai-curated-remote/apollo/5.0.1
+openai-curated-remote/app-6a314a73f8ac819195b0d55e36b9c609/2.13.0
 openai-curated-remote/binance/5.0.1
 openai-curated-remote/biorender/2.0.1
 openai-curated-remote/figma/28.0.0
