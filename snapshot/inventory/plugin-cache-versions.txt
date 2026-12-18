@@ -4,8 +4,6 @@ openai-bundled/codex-app-tools/26.1212.41730
 openai-bundled/computer-use/1.0.1002552
 openai-bundled/unified-computer-use/26.1212.41730
 openai-bundled/visualize/1.0.132
-openai-curated-remote/github/0.1.13-77c10e110b37
-openai-curated-remote/google-drive/0.1.32
 openai-curated-remote/openai-templates/0.1.1
 openai-curated-remote/pages/0.1.50
 openai-curated-remote/plugin-management/0.1.2-proactive.1
