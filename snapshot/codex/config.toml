@@ -636,3 +636,6 @@ startup_timeout_sec = 30
 
 [mcp_servers.deepwiki]
 url = "https://mcp.deepwiki.com/mcp"
+
+[mcp_servers.luxalgo]
+url = "https://mcp.luxalgo.com/mcp"
