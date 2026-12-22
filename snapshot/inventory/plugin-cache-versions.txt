@@ -1,10 +1,10 @@
 i-have-adhd/i-have-adhd/0.5.0
-openai-bundled/browser/26.1215.61830
-openai-bundled/codex-app-tools/26.1215.61830
-openai-bundled/computer-use/1.0.1002610
+openai-bundled/browser/26.1218.42203
+openai-bundled/codex-app-tools/26.1218.42203
+openai-bundled/computer-use/1.0.1002633
 openai-bundled/plan/0.45.2
-openai-bundled/unified-computer-use/26.1215.61830
-openai-bundled/visualize/1.1.0
+openai-bundled/unified-computer-use/26.1218.42203
+openai-bundled/visualize/1.1.1
 openai-curated-remote/github/0.1.13-77c10e110b37
 openai-curated-remote/google-drive/0.1.32
 openai-curated-remote/openai-templates/0.1.1
