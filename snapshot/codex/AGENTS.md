@@ -184,3 +184,7 @@ codedb MCP tools FIRST, before shell search or bulk file reads:
 Managed by `codedb codex install` — edits inside this block are overwritten.
 Remove it with `codedb codex uninstall`.
 <!-- codedb:end -->
+
+## Linear in T3 Code
+
+In T3 Code, when I ask for my Linear tickets or tickets assigned to me, use Abdul Rahman’s Linear user ID `ca48c653-e4ae-4fd7-98b7-2caf726e2dc9` for the assigned user filter.
