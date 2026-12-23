@@ -6,7 +6,7 @@ openai-bundled/plan/0.45.2
 openai-bundled/unified-computer-use/26.1218.42203
 openai-bundled/visualize/1.1.1
 openai-curated-remote/apollo/5.0.1
-openai-curated-remote/app-695325bae7348191b58ae9349a963d22/3.0.8
+openai-curated-remote/app-695325bae7348191b58ae9349a963d22/3.0.9
 openai-curated-remote/app-6a314a73f8ac819195b0d55e36b9c609/2.24.0
 openai-curated-remote/audiogen/1.0.22
 openai-curated-remote/binance/5.0.1
