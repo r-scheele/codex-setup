@@ -6,7 +6,6 @@ openai-bundled/plan/0.45.2
 openai-bundled/unified-computer-use/26.1218.151242
 openai-bundled/visualize/1.1.1
 openai-curated-remote/audiogen/1.0.25
-openai-curated-remote/binance/5.0.1
 openai-curated-remote/openai-templates/0.1.1
 openai-curated-remote/pages/0.1.50
 openai-curated-remote/plugin-management/0.1.2-proactive.1
